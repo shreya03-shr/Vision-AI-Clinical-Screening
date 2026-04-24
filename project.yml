@@ -1,0 +1,36 @@
+name: VisionAI
+options:
+  bundleIdPrefix: com.visionai
+  deploymentTarget:
+    iOS: "16.0"
+  defaultConfig: Debug
+  createIntermediateGroups: true
+
+settings:
+  SWIFT_VERSION: "5.9"
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  VisionAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - VisionAI/Sources
+      - VisionAI/Assets.xcassets
+    info:
+      path: VisionAI/Info.plist
+      properties:
+        NSCameraUsageDescription: "Vision AI uses the camera for clinical face distance tracking and gaze analysis."
+        NSMicrophoneUsageDescription: "Vision AI uses the microphone for voice-controlled clinical inputs."
+        NSSpeechRecognitionUsageDescription: "Vision AI uses speech recognition to automate the eye screening process."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.visionai.eyetest
+      SWIFT_VERSION: "5.9"
+      TARGETED_DEVICE_FAMILY: "1,2"
+      SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: "YES"
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

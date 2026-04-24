@@ -1,0 +1,17 @@
+# Xcode
+#
+# gitignore contributors: switch to the 
+# https://github.com/github/gitignore/blob/main/Swift.gitignore for latest
+
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# Swift Package Manager
+.build/
+
+# XCodeGen
+.xcodegen/
